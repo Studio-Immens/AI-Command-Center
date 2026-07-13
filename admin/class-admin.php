@@ -210,7 +210,7 @@ class AICC_Admin {
 
         $instance_id = sanitize_text_field($_POST['instance_id']);
         $manager = AICC_AI_Manager::get_instance();
-        $provider = $manager->get_instance($instance_id);
+        $provider = $manager->get_provider($instance_id);
 
         if (!$provider) {
             wp_send_json_error(array('message' => __('Provider not found.', 'ai-command-center')));

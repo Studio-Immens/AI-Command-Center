@@ -40,7 +40,7 @@ class AICC_AI_Manager {
         return $this->instances;
     }
 
-    public function get_instance($instance_id) {
+    public function get_provider($instance_id) {
         $instances = $this->get_instances();
         return isset($instances[$instance_id]) ? $instances[$instance_id] : null;
     }
@@ -69,7 +69,7 @@ class AICC_AI_Manager {
 
     public function call_ai($prompt, $instance_id = '', $model = '', $json_mode = false, $max_tokens = 2048) {
         if (!empty($instance_id)) {
-            $provider = $this->get_instance($instance_id);
+            $provider = $this->get_provider($instance_id);
         } else {
             $provider = $this->get_default_instance();
         }
@@ -81,7 +81,7 @@ class AICC_AI_Manager {
 
     public function stream_ai($prompt, $instance_id = '', $model = '', $callback = null) {
         if (!empty($instance_id)) {
-            $provider = $this->get_instance($instance_id);
+            $provider = $this->get_provider($instance_id);
         } else {
             $provider = $this->get_default_instance();
         }

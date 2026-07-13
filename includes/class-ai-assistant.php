@@ -27,7 +27,7 @@ class AICC_AI_Assistant {
         try {
             $manager = AICC_AI_Manager::get_instance();
             if (!empty($instance_id)) {
-                $provider = $manager->get_instance($instance_id);
+                $provider = $manager->get_provider($instance_id);
             } else {
                 $provider = $manager->get_default_instance();
             }

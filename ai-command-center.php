@@ -15,6 +15,8 @@
  */
 
 defined('ABSPATH') or exit;
+if (defined('AICC_LOADED')) return;
+define('AICC_LOADED', true);
 
 define('AICC_VERSION', '1.0.0');
 define('AICC_PLUGIN_DIR', plugin_dir_path(__FILE__));
