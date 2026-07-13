@@ -1,0 +1,66 @@
+<?php
+/**
+ * Plugin Name: AI Command Center
+ * Plugin URI: https://wordpress.org/plugins/ai-command-center
+ * Description: Multi-provider AI control center for WordPress. Chat with AI, generate content, manage providers.
+ * Version: 1.0.0
+ * Requires at least: 5.8
+ * Requires PHP: 7.4
+ * Author: Studio Immens
+ * Author URI: https://studioimmens.com
+ * License: GPL v2 or later
+ * License URI: https://www.gnu.org/licenses/gpl-2.0.html
+ * Text Domain: ai-command-center
+ * Domain Path: /languages
+ */
+
+defined('ABSPATH') or exit;
+
+define('AICC_VERSION', '1.0.0');
+define('AICC_PLUGIN_DIR', plugin_dir_path(__FILE__));
+define('AICC_PLUGIN_URL', plugin_dir_url(__FILE__));
+
+require_once AICC_PLUGIN_DIR . 'includes/class-helpers.php';
+require_once AICC_PLUGIN_DIR . 'includes/abstract-ai-provider.php';
+require_once AICC_PLUGIN_DIR . 'includes/class-ai-manager.php';
+require_once AICC_PLUGIN_DIR . 'includes/class-model-registry.php';
+require_once AICC_PLUGIN_DIR . 'includes/class-content-generator.php';
+require_once AICC_PLUGIN_DIR . 'includes/class-ai-assistant.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-gemini.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-openai.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-claude.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-perplexity.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-openrouter.php';
+require_once AICC_PLUGIN_DIR . 'includes/providers/class-custom-openai.php';
+require_once AICC_PLUGIN_DIR . 'admin/class-admin.php';
+
+register_activation_hook(__FILE__, 'aicc_activate');
+register_deactivation_hook(__FILE__, 'aicc_deactivation');
+
+function aicc_activate() {
+    add_option('aicc_version', AICC_VERSION);
+    aicc_register_ai_providers();
+    wp_schedule_event(time(), 'daily', 'aicc_daily_cleanup');
+}
+
+function aicc_deactivation() {
+    wp_clear_scheduled_hook('aicc_daily_cleanup');
+}
+
+add_action('plugins_loaded', 'aicc_init');
+function aicc_init() {
+    load_plugin_textdomain('ai-command-center', false, dirname(plugin_basename(__FILE__)) . '/languages');
+    aicc_register_ai_providers();
+    AICC_Admin::get_instance()->init();
+}
+
+function aicc_register_ai_providers() {
+    $manager = AICC_AI_Manager::get_instance();
+
+    $manager->register_provider('gemini', 'AICC_Gemini');
+    $manager->register_provider('openai', 'AICC_OpenAI');
+    $manager->register_provider('claude', 'AICC_Claude');
+    $manager->register_provider('perplexity', 'AICC_Perplexity');
+    $manager->register_provider('openrouter', 'AICC_OpenRouter');
+    $manager->register_provider('custom_openai', 'AICC_Custom_OpenAI');
+}
