@@ -59,10 +59,18 @@ function aicc_init() {
 function aicc_register_ai_providers() {
     $manager = AICC_AI_Manager::get_instance();
 
-    $manager->register_provider('gemini', 'AICC_Gemini');
-    $manager->register_provider('openai', 'AICC_OpenAI');
-    $manager->register_provider('claude', 'AICC_Claude');
-    $manager->register_provider('perplexity', 'AICC_Perplexity');
-    $manager->register_provider('openrouter', 'AICC_OpenRouter');
-    $manager->register_provider('custom_openai', 'AICC_Custom_OpenAI');
+    $providers = array(
+        'gemini'       => 'AICC_Gemini',
+        'openai'       => 'AICC_OpenAI',
+        'claude'       => 'AICC_Claude',
+        'perplexity'   => 'AICC_Perplexity',
+        'openrouter'   => 'AICC_OpenRouter',
+        'custom_openai' => 'AICC_Custom_OpenAI',
+    );
+
+    $providers = apply_filters('aicc_register_providers', $providers);
+
+    foreach ($providers as $id => $class_name) {
+        $manager->register_provider($id, $class_name);
+    }
 }

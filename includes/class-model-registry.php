@@ -60,4 +60,15 @@ class AICC_Model_Registry {
         $models = self::get_models($provider_type);
         return isset($models[$model_id]['name']) ? $models[$model_id]['name'] : $model_id;
     }
+
+    /**
+     * Force refresh models for a provider type (useful for OpenRouter live fetch).
+     */
+    public static function refresh_models($provider_type) {
+        if ($provider_type === 'openrouter') {
+            delete_transient('aicc_openrouter_models');
+        }
+        self::$models = array();
+        return self::get_models($provider_type);
+    }
 }

@@ -11,6 +11,30 @@ abstract class AICC_AI_Provider {
     abstract public function get_available_models();
     abstract protected function call_api($endpoint, $args, $method = 'POST');
 
+    /**
+     * Returns capabilities supported by this provider.
+     * Override in concrete provider if needed.
+     */
+    public function get_capabilities() {
+        return array(
+            'streaming'       => true,
+            'json_mode'       => true,
+            'custom_endpoint' => false,
+        );
+    }
+
+    /**
+     * Lightweight connection test.
+     * Override in concrete provider for a provider-specific test.
+     */
+    public function test_connection() {
+        $models = $this->get_available_models();
+        if (!empty($models)) {
+            return array('success' => true, 'message' => sprintf(__('Connection successful (%d models available).', 'ai-command-center'), count($models)));
+        }
+        throw new Exception(__('No models returned by the provider.', 'ai-command-center'));
+    }
+
     public function set_config($config) {
         $this->config = $config;
         if (!empty($config['api_key'])) {
