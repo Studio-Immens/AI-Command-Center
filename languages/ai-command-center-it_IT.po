@@ -1,0 +1,582 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Command Center\n"
+"POT-Creation-Date: 2026-08-01T11:24:04+02:00\n"
+"PO-Revision-Date: 2026-08-01T11:24:04+02:00\n"
+"Last-Translator: Studio Immens <info@studioimmens.com>\n"
+"Language-Team: Studio Immens\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: i18n-tool\n"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid " — Multi-provider AI control center for WordPress."
+msgstr " — Centro di controllo IA multi-provider per WordPress."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "\">Configure one now</a>."
+msgstr "\">Configura uno ora</a>."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "A provider with this name already exists."
+msgstr "Esiste già un provider con questo nome."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "AI Assistant"
+msgstr "Assistente IA"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "AI Command Center"
+msgstr "AI Command Center"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "AI Provider"
+msgstr "Provider IA"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "AI Providers"
+msgstr "Provider IA"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "API Endpoint URL"
+msgstr "URL Endpoint API"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "API Key"
+msgstr "Chiave API"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "API Key is required."
+msgstr "La chiave API è obbligatoria."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-openrouter.php
+msgid "API error (HTTP %d)"
+msgstr "Errore API (HTTP %d)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "API error (HTTP %d): %s"
+msgstr "Errore API (HTTP %d): %s"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "About"
+msgstr "Informazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Add New Provider"
+msgstr "Aggiungi Nuovo Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Add Provider"
+msgstr "Aggiungi Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Add Your First Provider"
+msgstr "Aggiungi il Tuo Primo Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-claude.php
+msgid "Anthropic Claude"
+msgstr "Anthropic Claude"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Are you sure you want to delete this provider? This action cannot be undone."
+msgstr "Vuoi davvero eliminare questo provider? Questa azione non può essere annullata."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Article Title"
+msgstr "Titolo Articolo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Assistant"
+msgstr "Assistente"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Bulk Generation"
+msgstr "Generazione in Serie"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Cancel"
+msgstr "Annulla"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Category"
+msgstr "Categoria"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Chat with your AI to get help with content, ideas, and WordPress tasks."
+msgstr "Chatta con la tua IA per ricevere aiuto con contenuti, idee e attività WordPress."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "Choose which provider to use by default for all AI operations."
+msgstr "Scegli quale provider usare di default per tutte le operazioni IA."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Clear"
+msgstr "Svuota"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Configure Providers"
+msgstr "Configura Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Configure and manage your AI provider instances. Drag to reorder — order determines fallback priority."
+msgstr "Configura e gestisci le tue istanze di provider IA. Trascina per riordinarle: l'ordine determina la priorità di fallback."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "Configure global settings for AI Command Center."
+msgstr "Configura le impostazioni globali di AI Command Center."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Configured Providers"
+msgstr "Provider Configurati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Connection successful (%d models available)."
+msgstr "Connessione riuscita (%d modelli disponibili)."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Connection successful!"
+msgstr "Connessione riuscita!"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Connection test failed."
+msgstr "Test di connessione fallito."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Content Generator"
+msgstr "Generatore di Contenuti"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Context information: %s"
+msgstr "Informazioni di contesto: %s"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Conversational"
+msgstr "Conversazionale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Create a WordPress article about \"%s\". Title: \"%s\". %s Keywords to include: %s. Return valid JSON with: title, content (full HTML with h2, h3, p, ul), excerpt (max 160 chars), tags (array)."
+msgstr "Crea un articolo WordPress su \"%s\". Titolo: \"%s\". %s Parole chiave da includere: %s. Restituisci un JSON valido con: title, content (HTML completo con h2, h3, p, ul), excerpt (max 160 caratteri), tags (array)."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-custom-openai.php
+msgid "Custom OpenAI-compatible"
+msgstr "OpenAI compatibile personalizzato"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-custom-openai.php
+msgid "Custom endpoint not configured."
+msgstr "Endpoint personalizzato non configurato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Default"
+msgstr "Predefinito"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "Default AI Provider"
+msgstr "Provider IA Predefinito"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Default Model"
+msgstr "Modello Predefinito"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Default model"
+msgstr "Modello predefinito"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Default provider"
+msgstr "Provider predefinito"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Default provider updated."
+msgstr "Provider predefinito aggiornato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Delete"
+msgstr "Elimina"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Delete Provider"
+msgstr "Elimina Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Draft"
+msgstr "Bozza"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Edit Provider"
+msgstr "Modifica Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Enable this provider"
+msgstr "Abilita questo provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Enter your API key"
+msgstr "Inserisci la tua chiave API"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Error loading models"
+msgstr "Errore nel caricamento dei modelli"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Error saving provider."
+msgstr "Errore nel salvataggio del provider."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Failed to create post."
+msgstr "Creazione dell'articolo fallita."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Failed to generate article."
+msgstr "Generazione dell'articolo fallita."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "First available"
+msgstr "Primo disponibile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Formal"
+msgstr "Formale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Generate"
+msgstr "Genera"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Generate Content"
+msgstr "Genera Contenuto"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Generate WordPress articles using AI. Choose single or bulk generation."
+msgstr "Genera articoli WordPress usando l'IA. Scegli la generazione singola o in serie."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Generation Mode"
+msgstr "Modalità di Generazione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-gemini.php
+msgid "Google Gemini"
+msgstr "Google Gemini"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Informal"
+msgstr "Informale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Informative"
+msgstr "Informativo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Instance Name"
+msgstr "Nome Istanza"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Instance name is required."
+msgstr "Il nome dell'istanza è obbligatorio."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Invalid article structure from AI."
+msgstr "Struttura dell'articolo non valida dall'IA."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Invalid provider type."
+msgstr "Tipo di provider non valido."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Keywords (optional)"
+msgstr "Parole chiave (opzionali)"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Loading providers..."
+msgstr "Caricamento provider..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Loading..."
+msgstr "Caricamento..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-ai-assistant.php
+msgid "Message is required."
+msgstr "Il messaggio è obbligatorio."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Model"
+msgstr "Modello"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Naturally incorporate these keywords: %s"
+msgstr "Integra naturalmente queste parole chiave: %s"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Network error."
+msgstr "Errore di rete."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-ai-manager.php
+msgid "No AI provider configured."
+msgstr "Nessun provider IA configurato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-ai-assistant.php
+msgid "No AI provider configured. Configure one in AI Command Center > AI Providers."
+msgstr "Nessun provider IA configurato. Configurane uno in AI Command Center > Provider IA."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-ai-manager.php
+msgid "No AI provider configured. Please add at least one provider in AI Command Center settings."
+msgstr "Nessun provider IA configurato. Aggiungi almeno un provider nelle impostazioni di AI Command Center."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "No models available"
+msgstr "Nessun modello disponibile"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "No models returned by the provider."
+msgstr "Il provider non ha restituito modelli."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "No providers configured yet."
+msgstr "Nessun provider configurato ancora."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "No providers configured yet. Add your first AI provider to get started."
+msgstr "Nessun provider configurato ancora. Aggiungi il tuo primo provider IA per iniziare."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "No usage data yet."
+msgstr "Nessun dato di utilizzo ancora."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Number of Articles"
+msgstr "Numero di Articoli"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Open AI Assistant"
+msgstr "Apri Assistente IA"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-openai.php
+msgid "OpenAI"
+msgstr "OpenAI"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-openrouter.php
+msgid "OpenRouter"
+msgstr "OpenRouter"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Order saved."
+msgstr "Ordine salvato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/providers/class-perplexity.php
+msgid "Perplexity"
+msgstr "Perplexity"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Persuasive"
+msgstr "Persuasivo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Please fill in provider type and API key first."
+msgstr "Compila prima il tipo di provider e la chiave API."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Please select a provider type."
+msgstr "Seleziona un tipo di provider."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Professional"
+msgstr "Professionale"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Provider Type"
+msgstr "Tipo di Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Provider deleted."
+msgstr "Provider eliminato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Provider not found."
+msgstr "Provider non trovato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Provider saved successfully."
+msgstr "Provider salvato con successo."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Provider status updated."
+msgstr "Stato del provider aggiornato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Provider type not found."
+msgstr "Tipo di provider non trovato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Providers active and ready."
+msgstr "Provider attivi e pronti."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Publish"
+msgstr "Pubblica"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Quick Actions"
+msgstr "Azioni Rapide"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Refresh models"
+msgstr "Aggiorna modelli"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "Return valid JSON only with: title (string), content (full article HTML with h2, h3, p, ul, ol), excerpt (max 160 chars), tags (array of strings). Do not wrap in markdown code blocks."
+msgstr "Restituisci solo un JSON valido con: title (stringa), content (HTML completo dell'articolo con h2, h3, p, ul, ol), excerpt (max 160 caratteri), tags (array di stringhe). Non racchiudere in blocchi di codice markdown."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Save Provider"
+msgstr "Salva Provider"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "Save Settings"
+msgstr "Salva Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Saving..."
+msgstr "Salvataggio..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Say \"OK\" if you are working."
+msgstr "Rispondi \"OK\" se stai funzionando."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Select a model..."
+msgstr "Seleziona un modello..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Select a provider type first..."
+msgstr "Seleziona prima un tipo di provider..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Select a provider..."
+msgstr "Seleziona un provider..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Send"
+msgstr "Invia"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/class-admin.php
+msgid "Settings saved."
+msgstr "Impostazioni salvate."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Single Article"
+msgstr "Articolo Singolo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Status"
+msgstr "Stato"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Stream error: %s"
+msgstr "Errore di streaming: %s"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/settings.php
+msgid "Supported providers: Google Gemini, OpenAI, Anthropic Claude, Perplexity, OpenRouter, Custom OpenAI-compatible."
+msgstr "Provider supportati: Google Gemini, OpenAI, Anthropic Claude, Perplexity, OpenRouter, OpenAI compatibile personalizzato."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Test Connection"
+msgstr "Testa Connessione"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "Testing connection..."
+msgstr "Test della connessione..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/admin/js/admin.js
+msgid "This field is required."
+msgstr "Questo campo è obbligatorio."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/providers.php
+msgid "Toggle visibility"
+msgstr "Mostra/nascondi"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Tone"
+msgstr "Tono"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/generator.php
+msgid "Topic / Theme"
+msgstr "Argomento / Tema"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Total API Calls"
+msgstr "Chiamate API Totali"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Total Tokens Used"
+msgstr "Token Totali Utilizzati"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/assistant.php
+msgid "Type your message..."
+msgstr "Scrivi il tuo messaggio..."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Usage Overview"
+msgstr "Panoramica Utilizzo"
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a casual, informal tone."
+msgstr "Scrivi in un tono casuale e informale."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a clear, engaging tone."
+msgstr "Scrivi in un tono chiaro e coinvolgente."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a formal, academic tone."
+msgstr "Scrivi in un tono formale e accademico."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a friendly, conversational tone."
+msgstr "Scrivi in un tono amichevole e colloquiale."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a persuasive, compelling tone."
+msgstr "Scrivi in un tono persuasivo e convincente."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in a professional, authoritative tone."
+msgstr "Scrivi in un tono professionale e autorevole."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "Write in an informative, educational tone."
+msgstr "Scrivi in un tono informativo ed educativo."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-content-generator.php
+msgid "You are a WordPress content writer. Create article %d of %d about \"%s\". Tone: %s."
+msgstr "Sei un content writer WordPress. Crea l'articolo %d di %d su \"%s\". Tono: %s."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "You are a content analyst. Provide detailed analysis and insights."
+msgstr "Sei un analista di contenuti. Fornisci analisi e approfondimenti dettagliati."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "You are a professional WordPress content creator. %s Generate well-structured page content with proper HTML."
+msgstr "Sei un creatore di contenuti WordPress professionale. %s Genera contenuti di pagina ben strutturati con HTML corretto."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "You are a professional WordPress content writer. %s Generate a well-structured article with proper HTML formatting. Use h2, h3, p, ul, ol tags. Include an engaging title as an h1 tag at the top."
+msgstr "Sei uno scrittore di contenuti WordPress professionale. %s Genera un articolo ben strutturato con una formattazione HTML corretta. Usa i tag h2, h3, p, ul, ol. Includi un titolo accattivante come tag h1 in cima."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/abstract-ai-provider.php
+msgid "You are a social media content creator. Generate engaging social media posts."
+msgstr "Sei un creatore di contenuti per i social media. Genera post coinvolgenti per i social."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/includes/class-ai-assistant.php
+msgid "You are an AI assistant integrated into a WordPress site. Help the user with content creation, WordPress questions, and general tasks. Be concise and helpful."
+msgstr "Sei un assistente IA integrato in un sito WordPress. Aiuta l'utente con la creazione di contenuti, domande su WordPress e attività generali. Sii conciso e disponibile."
+
+#: C:/Users/mauro/Local Sites/local/app/public/wp-content/plugins/AI-Command-Center/templates/dashboard.php
+msgid "Your central hub for AI-powered content creation and management."
+msgstr "Il tuo hub centrale per la creazione e la gestione di contenuti con l'IA."
+
