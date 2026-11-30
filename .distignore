@@ -1,0 +1,17 @@
+﻿
+# --- Esclusioni di distribuzione (aggiunte automaticamente) ---
+# Impediscono che documentazione interna e file di sviluppo finiscano
+# nello zip scaricato dai clienti. Vedi tools/dist/README.md
+.git
+.github
+.gitignore
+.gitattributes
+.distignore
+.superpowers
+.opencode
+docs
+node_modules
+*.log
+*.bak
+*.po
+vendor

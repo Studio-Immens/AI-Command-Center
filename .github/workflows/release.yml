@@ -1,3 +1,20 @@
+﻿# Template di workflow di release per i plugin Studio Immens.
+#
+# COME USARLO
+# 1. Copia questo file in <plugin>/.github/workflows/release.yml
+# 2. Sostituisci i segnaposto:
+#      AI-Command-Center   es. studio-immens-quick-order
+#      ai-command-center   es. studio-immens-quick-order (senza .php)
+# 3. Assicurati che <plugin>/.distignore esista ed elenchi docs/ e i file
+#    di sviluppo (vedi il .distignore di Immens-CRM-Core come riferimento).
+#
+# COSA CAMBIA RISPETTO AL VECCHIO WORKFLOW
+# Il vecchio usava `git archive`, che IGNORA .distignore e archivia tutto il
+# repository: la documentazione interna (piani, note su ambienti, path locali)
+# finiva nello zip scaricato dai clienti. Qui lo zip si costruisce rispettando
+# le esclusioni, e prima della pubblicazione c'Ã¨ un controllo che farebbe
+# fallire la release se qualcosa di non distribuibile fosse rimasto dentro.
+
 name: Generate Release
 
 on:
@@ -38,11 +55,105 @@ jobs:
             echo "Tag $TAG does not exist. Proceeding with release."
           fi
 
-      - name: Create ZIP for WordPress
+      - name: Build distributable ZIP
         if: steps.check_tag.outputs.exists == 'false'
         run: |
-          git archive --format=zip --prefix=ai-command-center/ -o ai-command-center.zip HEAD
-          echo "ZIP created: ai-command-center.zip"
+          set -euo pipefail
+
+          # Percorsi che non devono MAI finire nello zip, indipendentemente
+          # da cosa dice .distignore. La difesa non dipende da un file che
+          # qualcuno puÃ² dimenticare di aggiornare.
+          EXCLUDE_ALWAYS=(
+            ".git" ".github" ".gitignore" ".gitattributes" ".distignore"
+            ".superpowers" ".opencode" ".playwright-mcp" ".idea" ".vscode"
+            "node_modules" "docs"
+            "*.log" "*.bak" "*.zip" "*.tar.gz" "*.swp" "*.orig" "*.rej"
+            "*.po"
+          )
+
+          STAGE=$(mktemp -d)
+          DEST="$STAGE/AI-Command-Center"
+          mkdir -p "$DEST"
+
+          EXCLUDES=()
+          for e in "${EXCLUDE_ALWAYS[@]}"; do EXCLUDES+=("--exclude=$e"); done
+          if [ -f .distignore ]; then
+            EXCLUDES+=("--exclude-from=.distignore")
+            echo "Applico anche .distignore"
+          else
+            echo "::warning::.distignore assente: mi affido solo alle esclusioni di sicurezza"
+          fi
+
+          rsync -a "${EXCLUDES[@]}" ./ "$DEST"/
+
+          # Pulizia difensiva dopo la copia.
+          for p in docs .git .github .superpowers .opencode node_modules; do
+            [ -e "$DEST/$p" ] && rm -rf "$DEST/$p"
+          done
+          find "$DEST" -type f \( -name '*.log' -o -name '*.bak' -o -name '*.swp' \) -delete 2>/dev/null || true
+
+          ( cd "$STAGE" && zip -rq AI-Command-Center.zip AI-Command-Center )
+          mv "$STAGE/AI-Command-Center.zip" "AI-Command-Center.zip"
+
+          echo "Zip creato ($(du -h AI-Command-Center.zip | cut -f1))"
+
+      - name: Verify nothing internal leaked
+        if: steps.check_tag.outputs.exists == 'false'
+        run: |
+          set -euo pipefail
+
+          ZIP="AI-Command-Center.zip"
+          LIST=$(unzip -Z1 "$ZIP" | grep -v '/$' || true)
+
+          echo "File nello zip: $(printf '%s\n' "$LIST" | wc -l | tr -d ' ')"
+
+          # 1. Percorsi vietati
+          FAILED=0
+          for pattern in 'docs/' 'superpowers/' '.git/' '.github/' '.superpowers/' '.opencode/' 'node_modules/'; do
+            HITS=$(printf '%s\n' "$LIST" | grep -F "$pattern" || true)
+            if [ -n "$HITS" ]; then
+              echo "::error::Percorso vietato nello zip: $pattern"
+              printf '%s\n' "$HITS" | head -10
+              FAILED=1
+            fi
+          done
+
+          # 2. File di sviluppo alla radice
+          for f in .distignore .gitignore .gitattributes INTERNAL_DOCUMENTATION.md composer.json composer.lock package.json; do
+            if printf '%s\n' "$LIST" | grep -qE "(^|/)$(printf '%s' "$f" | sed 's/\./\\./g')$"; then
+              echo "::error::File di sviluppo nello zip: $f"
+              FAILED=1
+            fi
+          done
+
+          # 2b. Sorgenti di traduzione: contengono i path locali nei commenti
+          PO_HITS=$(printf '%s\n' "$LIST" | grep -Ei '\.po$' || true)
+          if [ -n "$PO_HITS" ]; then
+            echo "::error::File .po nello zip (contengono path locali); a runtime bastano .mo e .l10n.php"
+            printf '%s\n' "$PO_HITS" | head -5
+            FAILED=1
+          fi
+
+          # 3. Contenuto sensibile
+          TMPD=$(mktemp -d)
+          unzip -q "$ZIP" -d "$TMPD"
+          for pat in 'C:\\Users\\' 'Local Sites' 'opencode_key' 'BEGIN (RSA |OPENSSH )?PRIVATE KEY' 'ghp_[A-Za-z0-9]{30,}' 'sk-[A-Za-z0-9]{30,}'; do
+            HITS=$(grep -rIlE "$pat" "$TMPD" 2>/dev/null || true)
+            if [ -n "$HITS" ]; then
+              echo "::error::Contenuto sensibile (pattern: $pat)"
+              printf '%s\n' "$HITS" | head -5 | sed "s|$TMPD/||"
+              FAILED=1
+            fi
+          done
+          rm -rf "$TMPD"
+
+          if [ "$FAILED" -ne 0 ]; then
+            echo "La release Ã¨ bloccata: lo zip contiene materiale non distribuibile."
+            echo "Aggiungi i percorsi mancanti a .distignore e riprova."
+            exit 1
+          fi
+
+          echo "Verifica superata: nessun file interno nello zip."
 
       - name: Create Release
         if: steps.check_tag.outputs.exists == 'false'
@@ -50,7 +161,7 @@ jobs:
         with:
           tag_name: v${{ steps.get_version.outputs.VERSION }}
           name: Version ${{ steps.get_version.outputs.VERSION }}
-          files: ai-command-center.zip
+          files: AI-Command-Center.zip
           generate_release_notes: true
           draft: false
           prerelease: false
