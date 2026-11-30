@@ -3,7 +3,7 @@
  * Plugin Name: AI Command Center
  * Plugin URI: https://wordpress.org/plugins/ai-command-center
  * Description: Multi-provider AI control center for WordPress. Chat with AI, generate content, manage providers.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Requires at least: 5.8
  * Requires PHP: 7.4
  * Author: Studio Immens
