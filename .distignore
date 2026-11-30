@@ -15,3 +15,10 @@ node_modules
 *.bak
 *.po
 vendor
+composer.json
+composer.lock
+package.json
+package-lock.json
+*.pot
+tests
+test
